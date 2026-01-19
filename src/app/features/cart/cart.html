@@ -1,0 +1,30 @@
+<div class="strategy-demo">
+  <h3>Strategy Pattern Demo</h3>
+
+  <div class="form-group">
+    <label for="userType">User Type</label>
+    <select id="userType" [(ngModel)]="userType">
+      <option value="regular">Regular</option>
+      <option value="premium">Premium</option>
+      <option value="employee">Employee</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label for="price">Price</label>
+    <input
+      id="price"
+      type="number"
+      [(ngModel)]="price"
+      placeholder="Enter price"
+    />
+  </div>
+
+  <button class="btn-primary" (click)="calculate()">
+    Calculate
+  </button>
+
+  <div class="result" *ngIf="finalPrice">
+    Final Price: <strong>{{ finalPrice }}</strong>
+  </div>
+</div>

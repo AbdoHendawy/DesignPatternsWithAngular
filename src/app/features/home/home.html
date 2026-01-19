@@ -1,0 +1,19 @@
+<div class="playground">
+  <h2>Design Patterns Playground</h2>
+
+  <div class="patterns">
+    @for (pattern of patterns; track pattern.id) {
+      <div class="card">
+        <h3>{{ pattern.name }}</h3>
+        <p>{{ pattern.description }}</p>
+
+        <a
+          [routerLink]="pattern.route"
+          class="btn"
+        >
+          Try Demo →
+        </a>
+      </div>
+    }
+  </div>
+</div>
